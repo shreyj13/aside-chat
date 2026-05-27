@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aside Chat</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar for chat list -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h2>Chats</h2>
+                <button id="newChatBtn" class="new-chat-btn">+ New Chat</button>
+            </div>
+            <div id="chatList" class="chat-list"></div>
+        </div>
+
+        <!-- Main chat area -->
+        <div class="main-area">
+            <div class="container">
+                <div class="header">
+                    <h1 id="chatTitle">Aside Chat</h1>
+                    <div class="header-controls">
+                        <button id="renameChatBtn" class="icon-btn" title="Rename chat">✏️</button>
+                        <button id="deleteChatBtn" class="icon-btn" title="Delete chat">🗑️</button>
+                        <button id="modeBtn" class="mode-btn main-mode">Main Thread</button>
+                    </div>
+                </div>
+                
+                <div id="chatContainer" class="chat-container"></div>
+                
+                <div class="input-area">
+                    <textarea id="messageInput" placeholder="Type your message..."></textarea>
+                    <button id="sendBtn">Send</button>
+                </div>
+                
+                <div class="settings">
+                    <input type="password" id="apiKey" placeholder="Enter your Groq API key (get free at console.groq.com)">
+                    <button id="saveKey">Save Key</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

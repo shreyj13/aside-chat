@@ -1,0 +1,11 @@
+{
+  "name": "aside-chat-server",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "express-rate-limit": "^8.2.1",
+    "node-fetch": "^3.3.0"
+  }
+}

@@ -1,0 +1,5 @@
+node_modules/
+Groq API key.txt
+tempCodeRunnerFile.python
+*.env
+.env
